@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600;700;800&family=Margarine&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" type="image/png" href="assets/Favicon_Pencil.png" />
+    <title>FireOps - Most Deployment Ready Solution | Hackathon ITB 2026 Agentic AI</title>
+</head>
+
+<body class="site_project_containers fireops">
+    <aside class="sidebar">
+        <div class="sidebar_menu">
+            <header class="back_nav font-decorative">
+                <a href="index.html#projects">← Back to Projects</a>
+            </header>
+            <nav class="side_nav font-primary">
+                <ul role="list">
+                    <li><a href="#overview">The 24-Hour Sprint</a></li>
+                    <li><a href="#ground-truth">Ground Truth &amp; The Haze</a></li>
+                    <li><a href="#bottleneck">The Latency Bottleneck</a></li>
+                    <li><a href="#agentic-pipeline">Multi-Agent Engine</a></li>
+                    <li><a href="#tactical-ux">Designing for Chaos</a></li>
+                    <li><a href="#takeaways">Sprint Reflections</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="sidebar_info font-primary">
+            <div class="sidebar_info_item">
+                <span class="sidebar_info_label font-decorative">Role</span>
+                <span class="sidebar_info_value">Hipster (Product Designer) &amp; Presenter</span>
+            </div>
+            <div class="sidebar_info_item">
+                <span class="sidebar_info_label font-decorative">Event</span>
+                <span class="sidebar_info_value">Hackathon ITB 2026 Agentic AI (Devoteam &amp; Google Cloud)</span>
+            </div>
+            <div class="sidebar_info_item">
+                <span class="sidebar_info_label font-decorative">Award</span>
+                <span class="sidebar_info_value">Most Deployment Ready Solution</span>
+            </div>
+            <div class="sidebar_info_item">
+                <span class="sidebar_info_label font-decorative">Live Platform</span>
+                <span class="sidebar_info_value"><a href="https://fireops.byhan.id/" target="_blank"
+                        rel="noopener noreferrer"
+                        style="color: inherit; text-decoration: underline; font-weight: 600;">fireops.byhan.id
+                        ↗</a></span>
+            </div>
+        </div>
+    </aside>
+
+    <div class="content">
+        <div class="project_title">
+            <h3>On Bridging Code and Crisis</h3>
+        </div>
+
+        <section id="overview" class="project_desc">
+            <video controls loop muted>
+                <source src="assets/fireops/fireops-v2.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <h4 class="font-decorative">The 24-Hour Sprint</h4>
+            <p>During the intense 24-hour sprint of <strong>Hackathon ITB 2026 Agentic AI</strong>—organized by
+                Direktorat Hilirisasi dan Komersialisasi Produk Teknologi ITB
+                in partnership with Google Cloud, Devoteam, ADB, and PRIMESTeP—our team set out to
+                tackle one of Indonesia's most devastating recurring disasters: forest and peatland fires
+                (<em>karhutla</em>). Competing against top engineering and AI teams across the country, FireOps was
+                awarded as the <strong>Most Deployment Ready Solution</strong>.</p>
+            <p>Monitoring through the news, we saw one thing clearly: wildfire response does not need another
+                academic showcase, another static GIS map of dots, or an ungrounded proof-of-concept. What frontline
+                responders desperately lack is an <strong>autonomous operational bridge</strong>—a system that
+                translates real-time satellite telemetry, atmospheric physics, and field logistics into immediate, safe,
+                multi-scenario dispatch orders in minutes instead of hours.</p>
+        </section>
+
+        <section id="ground-truth" class="project_desc">
+            <h4 class="font-decorative">Ground Truth &amp; The Haze</h4>
+            <p>We opened our final pitch to the judges with a visceral reality check straight from the peatlands of
+                Kalimantan and Sumatera:</p>
+            <div class="three_images">
+                <img src="assets/fireops/Hook-slide-1.png" alt="Hook Slide 1">
+                <img src="assets/fireops/Hook-slide-2.png" alt="Hook Slide 2">
+                <img src="assets/fireops/Hook-slide-3.png" alt="Hook Slide 3">
+            </div>
+            <p>When peatlands ignite, visibility drops to near zero. But the invisible tragedy is the operational
+                paralysis on the ground. By October 2026 alone, the data painted a staggering picture:</p>
+
+            <div class="themes">
+                <div class="theme_box cols-3">
+                    <div class="theme_box_text">
+                        <h6>~202,000 Ha</h6>
+                        <p>Total forest and peatland burned across Indonesia per October 2026.</p>
+                    </div>
+                    <div class="theme_box_text">
+                        <h6>&gt;295,000</h6>
+                        <p>Reported acute respiratory infection (ISPA) cases across 7 provinces.</p>
+                    </div>
+                    <div class="theme_box_text">
+                        <h6>9 Hours</h6>
+                        <p>Average time required for field units (e.g. Regu 17 Palangka Raya) to execute a single
+                            containment run.</p>
+                    </div>
+                </div>
+            </div>
+
+            <p>Analyzing real field logs from units like Regu 17 in Palangka Raya revealed why conventional firefighting
+                breaks down:</p>
+
+            <div class="pill_list">
+                <div class="pill_item">
+                    <strong>Subsurface Embers</strong> — Peat stores smoldering embers meters underground, invisible to
+                    thermal satellites until they
+                    unexpectedly re-emerge behind containment lines.
+                </div>
+                <div class="pill_item">
+                    <strong>Flash Wind Inversions</strong> — Shifting micro-currents suddenly reverse fire fronts,
+                    turning escape routes into traps and
+                    putting firefighter lives in immediate peril.
+                </div>
+                <div class="pill_item">
+                    <strong>Logistical Friction</strong> — Roads end abruptly in swamps; mapped canals run bone-dry;
+                    heavy booster pumps must be hauled
+                    manually across unstable terrain.
+                </div>
+            </div>
+        </section>
+
+        <section id="bottleneck" class="project_desc">
+            <h4 class="font-decorative">The Latency Bottleneck: Why Tech Failed Before</h4>
+            <p>Actually, we are not starved for data. NASA FIRMS satellites orbit overhead, BMKG operates real-time
+                weather
+                radars, and regional agencies maintain detailed forestry GIS layers. Yet during an active blaze, this
+                data are all disconnected.</p>
+            <div class="highlight_box">
+                <p>Data without synthesis is just noise. In a crisis, technology must act as an operational bridge—not
+                    an ornament.</p>
+            </div>
+            <p>Existing systems fall into two fatal traps:</p>
+            <div class="themes">
+                <div class="theme_box cols-2">
+                    <div class="theme_box_text">
+                        <h6>Passive State Monitoring (e.g. SiPongi Kemenhut)</h6>
+                        <p>Acts purely as a historical logger, plotting hotspot pins hours after ignition with zero
+                            predictive physics, zero spread simulation, and zero tactical dispatch guidance.</p>
+                    </div>
+                    <div class="theme_box_text">
+                        <h6>Global Simulators (e.g. Technosylva)</h6>
+                        <p>Engineered for North American crown fires, completely detached from tropical peatland
+                            smoldering, canal hydrology, and Indonesia's regional BPBD incident command structures.</p>
+                    </div>
+                </div>
+            </div>
+
+            <p>We engineered FireOps to eliminate this cognitive latency through four core engineering directives:</p>
+            <div class="pill_list">
+                <div class="pill_item">
+                    <strong>1. Dynamic Nowcasting</strong> — Project spatial peat spread vectors factoring wind shifts
+                    and subsurface smoldering in real
+                    time.
+                </div>
+                <div class="pill_item">
+                    <strong>2. Adversarial Safety Checks</strong> — Simulate and stress-test escape route viability and
+                    toxic smoke exposure before deploying
+                    crews.
+                </div>
+                <div class="pill_item">
+                    <strong>3. Zero-Noise Tactical UI</strong> — Translate complex agent reasoning into 15-second
+                    scannable SITREPs and animated deployment
+                    routes.
+                </div>
+                <div class="pill_item">
+                    <strong>4. Day-Zero Deployability</strong> — Deliver an end-to-end, production-ready cloud system
+                    that BPBDs and private concessions can
+                    adopt today.
+                    routes.
+                </div>
+            </div>
+        </section>
+
+        <section id="agentic-pipeline" class="project_desc">
+            <h4 class="font-decorative">Multi-Agent Engine</h4>
+            <p>To turn continuous spatial telemetry into safe, executable orders, we built a <strong>3-Stage Multi-Agent
+                    Architecture</strong> on Google Cloud Vertex AI (Gemini), Google ADK (Agent Development Kit), and
+                Python FastAPI on Google Cloud Run.</p>
+
+            <figure class="image_caption">
+                <img src="assets/fireops/Architecture.png" alt="FireOps System Architecture Diagram">
+                <figcaption class="img_caption font-decorative">FireOps System Architecture Diagram</figcaption>
+            </figure>
+
+            <div class="themes">
+                <div class="theme_box cols-3">
+                    <div class="theme_box_text">
+                        <h6>Stage 1: Environmental &amp; Asset Ingestion</h6>
+                        <p><strong>Situation Agent</strong> ingests NASA FIRMS hotspots, BMKG wind vectors, and peat
+                            depth data to project burn perimeters. Concurrently, <strong>Resource Agent</strong> queries
+                            fleet readiness, water points, and helipads.</p>
+                    </div>
+                    <div class="theme_box_text">
+                        <h6>Stage 2: Generator–Critic Loop</h6>
+                        <p><strong>Strategist Agent</strong> generates three alternative containment plans. The
+                            <strong>Safety Officer Agent</strong> acts as an adversarial critic—rigorously testing each
+                            against wind reversals, retreat road blockages, and smoke hazards.
+                        </p>
+                    </div>
+                    <div class="theme_box_text">
+                        <h6>Stage 3: Governance &amp; Dispatch</h6>
+                        <p>Plans flow into the <strong>Operator Approval Gate</strong> where human commanders retain
+                            100% control. Once approved, <strong>Briefing &amp; SITREP Agent</strong> and
+                            <strong>Logistics Agent</strong> auto-dispatch tactical orders and supply chains.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <p>The client side runs on Vite 6, React 19, TypeScript 5.8, MapLibre GL 6, and Tailwind CSS 4, connected to
+                our backend via real-time Server-Sent Events (SSE) that stream multi-agent deliberation directly onto
+                the tactical map.</p>
+        </section>
+
+        <section id="tactical-ux" class="project_desc">
+            <h4 class="font-decorative">Designing for Chaos: The Hipster Role</h4>
+            <p>In a 24-hour sprint, product design isn't about making things look pretty—it’s about helping people think
+                clearly under intense pressure. Inside an emergency operations center, a confusing interface costs
+                lives. As the <strong>Hipster</strong>, my job was to make the system easy to read and reliable when it
+                mattered most:
+            </p>
+
+            <div class="themes">
+                <div class="theme_box cols-3">
+                    <div class="theme_box_text">
+                        <h6>Human-in-the-Loop by Design</h6>
+                        <p>AI never issues field orders autonomously. We framed the agentic loop as an executive
+                            advisor: laying out scenario trade-offs (ETA, Containment Probability, Crew Risk Index)
+                            while keeping the final greenlight strictly in human hands.</p>
+                    </div>
+                    <div class="theme_box_text">
+                        <h6>Spatial Nowcast Scrubber</h6>
+                        <p>Commanders scrub through an interactive nowcast timeline (0h, +3h, +6h, +12h) on MapLibre GL,
+                            watching projected peat spread against real topography, drainage canals, and nearby
+                            communities.</p>
+                    </div>
+                    <div class="theme_box_text">
+                        <h6>15-Second Scannable SITREPs</h6>
+                        <p>Multi-agent deliberation traces are condensed into scannable tactical briefing cards,
+                            automated voice-ready dispatch scripts, and animated deployment lines for ground radio
+                            transmission.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="takeaways" class="project_desc">
+            <h4 class="font-decorative">Reflections: Beyond the Stage</h4>
+            <p>Bringing home the <strong>Most Deployment Ready Solution</strong> award at Hackathon ITB 2026 was a
+                defining milestone. Navigating the intense 24-hour sprint proved that real-world product thinking lives
+                far beyond the Figma canvas—requiring fast engineering trade-offs and grounding chaotic field data into
+                an actionable problem framework.</p>
+            <p>Just as crucially, it taught me that brilliant technology means little without the confidence and clarity
+                to present it. Pitching FireOps to the judges wasn't about flaunting AI parameters; it was about owning
+                the room with conviction and translating complex systems into an urgent, human lifeline. Strong
+                presentation and unshakeable confidence are what truly bridge code to real-world impact.</p>
+
+            <div class="two_images">
+                <img src="assets/fireops/Team.jpeg" alt="Tim FireOps at ITB">
+                <p>When the sky turns amber with toxic haze, people don't care how many billions of tokens an AI model
+                    processes. They care whether that intelligence can shave 30 minutes off a dispatch route, locate an
+                    unblocked canal when wells are dry, and bring four firefighters home safely before the wind shifts.
+                    A huge salute to my teammates—Andi Farhan Hidayat, M. Dicky Isra, and M. Hasbullah. We built
+                    something that matters.</p>
+            </div>
+        </section>
+    </div>
+</body>
+
+</html>

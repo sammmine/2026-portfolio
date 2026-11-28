@@ -793,6 +793,15 @@ p,
 #learning,
 #testing,
 #visualization,
+#crisis,
+#architecture,
+#craft,
+#overview,
+#ground-truth,
+#bottleneck,
+#agentic-pipeline,
+#tactical-ux,
+#deployment-ready,
 #takeaways {
     margin-bottom: var(--space-l);
 }
@@ -802,6 +811,17 @@ p,
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: var(--space-m);
+}
+
+.three_images {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-m);
+}
+
+.three_images img {
+    width: 100%;
+    height: auto;
 }
 
 .highlight_box {
@@ -840,6 +860,19 @@ p,
     --empathy-note-bg: #CBE0F8;
     --empathy-note-text: #0f172a;
     --hmw-badge-bg: #005FBF;
+}
+
+.fireops {
+    --highlight-bg: #D85324;
+    --highlight-text: #fff;
+    --theme-box-bg: var(--highlight-bg);
+    --theme-box-text: var(--highlight-text);
+    --empathy-bg: #FFF4ED;
+    --empathy-border: #F97316;
+    --empathy-title: #C2410C;
+    --empathy-note-bg: #FFEDD5;
+    --empathy-note-text: #431407;
+    --hmw-badge-bg: #D85324;
 }
 
 .highlight_box p {
@@ -1192,6 +1225,7 @@ p,
     }
 
     .two_images,
+    .three_images,
     .dd_section {
         grid-template-columns: repeat(1, 1fr);
     }
