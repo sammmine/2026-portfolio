@@ -875,6 +875,19 @@ p,
     --hmw-badge-bg: #D85324;
 }
 
+.sastei {
+    --highlight-bg: #8B3A22;
+    --highlight-text: #fff;
+    --theme-box-bg: var(--highlight-bg);
+    --theme-box-text: var(--highlight-text);
+    --empathy-bg: #FDF6F0;
+    --empathy-border: #D17C58;
+    --empathy-title: #7C2D12;
+    --empathy-note-bg: #F7E4D8;
+    --empathy-note-text: #381A0E;
+    --hmw-badge-bg: #8B3A22;
+}
+
 .highlight_box p {
     color: var(--highlight-text, #fff);
     font-weight: 600;
