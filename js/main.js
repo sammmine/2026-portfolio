@@ -112,4 +112,44 @@ document.addEventListener("DOMContentLoaded", () => {
             requestAnimationFrame(updateFolderShapes);
         });
     });
+
+    // Archive Filter
+    const archiveFilterButtons = document.querySelectorAll(".archive_filters .filter");
+    const archiveArticles = document.querySelectorAll(".archive_container .article");
+    const categoryPills = document.querySelectorAll(".article_category_pill");
+
+    if (archiveFilterButtons.length > 0 && archiveArticles.length > 0) {
+        archiveFilterButtons.forEach((button) => {
+            button.addEventListener("click", () => {
+                archiveFilterButtons.forEach((btn) => btn.classList.remove("active"));
+                button.classList.add("active");
+
+                const selectedFilter = button.getAttribute("data-filter");
+
+                archiveArticles.forEach((article) => {
+                    const category = article.getAttribute("data-category");
+                    if (selectedFilter === "all" || category === selectedFilter) {
+                        article.style.display = "";
+                        article.style.animation = "none";
+                        void article.offsetHeight;
+                        article.style.animation = "";
+                    } else {
+                        article.style.display = "none";
+                    }
+                });
+            });
+        });
+
+        categoryPills.forEach((pill) => {
+            pill.addEventListener("click", (e) => {
+                e.preventDefault();
+                e.stopPropagation();
+                const targetFilter = pill.getAttribute("data-filter");
+                const matchingBtn = document.querySelector(`.archive_filters .filter[data-filter="${targetFilter}"]`);
+                if (matchingBtn) {
+                    matchingBtn.click();
+                }
+            });
+        });
+    }
 });

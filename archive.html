@@ -42,11 +42,17 @@
     <section class="hero_archive">
         <h2 class="font-decorative">Archive</h2>
         <p class="font-primary">Just some fun and random things that I want to showcase and document</p>
+
+        <div class="archive_filters flex">
+            <button class="filter active" data-filter="all">All</button>
+            <button class="filter" data-filter="creative">Creative</button>
+            <button class="filter" data-filter="reads">Reads</button>
+        </div>
     </section>
 
     <section class="archive_container">
         <div class="articles_list">
-            <article class="article">
+            <article class="article" data-category="creative">
                 <div class="article_main">
                     <a href="" class="article_title_link">
                         <h3 class="article_title font-primary">The "Zen" Process of Designing a Logo
@@ -56,16 +62,16 @@
                     <p class="article_excerpt font-primary">I was very intimidated with vectors. There was a time where
                         I prefer to just use sharp edges.
                     </p>
+
+                    <span class="article_category_pill font-primary" data-filter="creative">Creative</span>
                 </div>
 
                 <div class="article_thumbnail_wrap">
                     <img src="archive/assets/Logos_Article_Thumbnail.png" alt="Logos" class="article_thumbnail">
                 </div>
             </article>
-        </div>
 
-        <div class="articles_list">
-            <article class="article">
+            <article class="article" data-category="reads">
                 <div class="article_main">
                     <a href="" class="article_title_link">
                         <h3 class="article_title font-primary">Kalut: A Short Review
@@ -75,6 +81,8 @@
                     <p class="article_excerpt font-primary"><i>"Sejak saat itu aku memahami bahwa tak ada kesalahan
                             yang
                             benar-benar terlupakan selama hati nurani masih menyadarinya."</i></p>
+
+                    <span class="article_category_pill font-primary" data-filter="reads">Reads</span>
                 </div>
 
                 <div class="article_thumbnail_wrap">
@@ -82,10 +90,8 @@
                         alt="Kalut Book" class="article_thumbnail">
                 </div>
             </article>
-        </div>
 
-        <div class="articles_list">
-            <article class="article">
+            <article class="article" data-category="reads">
                 <div class="article_main">
                     <a href="" class="article_title_link">
                         <h3 class="article_title font-primary">Notes From Underground: A Short Review
@@ -95,6 +101,8 @@
                     <p class="article_excerpt font-primary">I saw someone on Reddit wrote, <i>"Notes from Underground?
                             More
                             like, Notes from an Incel."</i></p>
+
+                    <span class="article_category_pill font-primary" data-filter="reads">Reads</span>
                 </div>
 
                 <div class="article_thumbnail_wrap">
@@ -102,10 +110,8 @@
                         alt="Notes From Underground Book" class="article_thumbnail">
                 </div>
             </article>
-        </div>
 
-        <div class="articles_list">
-            <article class="article">
+            <article class="article" data-category="creative">
                 <div class="article_main">
                     <a href="" class="article_title_link">
                         <h3 class="article_title font-primary">My Figma Tutorial(s)
@@ -114,6 +120,8 @@
 
                     <p class="article_excerpt font-primary">This is an archive of the tutorials I have made for my HMIF
                         Lakara Visual & Design Division's staffs and IF3151 HCI 2026/2027 Students.</p>
+
+                    <span class="article_category_pill font-primary" data-filter="creative">Creative</span>
                 </div>
 
                 <div class="article_thumbnail_wrap">

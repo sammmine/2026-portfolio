@@ -1372,36 +1372,41 @@ p,
    Archive: Articles List
    ========================================================================== */
 .hero_archive {
-    width: 100%;
-    max-width: 840px;
-    margin: var(--space-2xl) auto var(--space-l);
+    margin: var(--space-2xl) 0 var(--space-l);
 }
 
 .hero_archive p {
     color: gray;
 }
 
+.archive_filters {
+    margin-top: var(--space-m);
+    gap: var(--space-xs);
+    flex-wrap: wrap;
+}
+
 .archive_container {
-    width: 100%;
-    max-width: 840px;
-    margin: var(--space-2xl) auto var(--space-3xl);
+    margin: var(--space-xl) 0 var(--space-3xl);
 }
 
 .articles_list {
     display: flex;
-    align-items: center;
+    flex-direction: column;
+    width: 100%;
 }
 
 .article {
+    width: 100%;
     display: flex;
     justify-content: space-between;
-    align-items: flex-start;
+    align-items: center;
     gap: var(--space-l);
     padding: var(--space-l) 0;
     border-bottom: 1px solid #ebebeb;
     text-decoration: none;
     color: inherit;
     margin-bottom: var(--space-s);
+    animation: cardFadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
 .article:first-child {
@@ -1413,6 +1418,7 @@ p,
     min-width: 0;
     display: flex;
     flex-direction: column;
+    justify-content: center;
     gap: var(--space-3xs);
 }
 
@@ -1428,7 +1434,7 @@ p,
     color: #1a1a1a;
     line-height: 1.25;
     letter-spacing: -0.015em;
-    margin-bottom: var(--space-3xs);
+    margin: 0;
     transition: color 0.15s ease;
 }
 
@@ -1446,6 +1452,30 @@ p,
     -webkit-line-clamp: 2;
     -webkit-box-orient: vertical;
     overflow: hidden;
+}
+
+.article_category_pill {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+    margin-top: var(--space-3xs);
+    padding: 6px 12px;
+    font-size: clamp(0.7rem, 0.68rem + 0.1vw, 0.76rem);
+    /* font-weight: 600; */
+    color: #000;
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 999px;
+    letter-spacing: 0.02em;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    user-select: none;
+}
+
+.article_category_pill:hover {
+    background-color: #000;
+    border-color: #000;
+    color: #fff;
 }
 
 .article_thumbnail_wrap {
@@ -1496,5 +1526,10 @@ p,
 
     .article_excerpt {
         -webkit-line-clamp: 2;
+    }
+
+    .article_category_pill {
+        font-size: 0.68rem;
+        padding: 1px 8px;
     }
 }
